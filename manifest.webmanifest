@@ -1,0 +1,2 @@
+{ "name": "코라이스 주문", "short_name": "코라이스 주문", "description": "쌀 · 김치 · 계란 주문하기", "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#0E4696", "theme_color": "#0E4696", "lang": "ko",
+  "icons": [ { "src": "icon.png", "sizes": "256x256", "type": "image/png", "purpose": "any" }, { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" } ] }
