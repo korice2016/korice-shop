@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#0E4696">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https:; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <!-- 이 QR 이 우리 서버로 가는지 보는 표시(서버 이름을 알아볼 수 없게 바꾼 글자). 올릴 때 한 번 채워요. 비어 있으면 안 봐요 -->
-<meta name="korice-shop-pin" content="">
+<meta name="korice-shop-pin" content="00e0bfaeef4e44092b8480a1dd405528898eb695b2ea4449b3ca5ca5728a0eb5">
 <title>코라이스 주문</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.png">
@@ -47,7 +47,7 @@ nav { display: flex; gap: 4px; padding: 14px 16px 6px; overflow-x: auto; scrollb
 .b2.ln2 { box-shadow: inset 0 0 0 2px #0E4696; }
 .fld { font-size: 15px; font-weight: 500; color: #3C4960; display: flex; flex-direction: column; gap: 6px; } .fld input, .fld textarea { width: 100%; min-height: 56px; border: 0; border-radius: 16px; background: #fff; padding: 13px 18px; font-size: 18px; font-weight: 500; color: #101B2D; line-height: 1.5; resize: none; }
 .msg { color: #B3261E; font-size: 16px; font-weight: 500; margin: 12px 4px 0; min-height: 0; } .msg:empty { display: none; }
-.dim { position: fixed; inset: 0; background: rgba(16,27,45,.62); display: flex; align-items: flex-end; justify-content: center; padding: 14px; z-index: 9; } .sheet { width: 100%; max-width: 452px; max-height: 92vh; overflow: auto; background: #fff; border-radius: 30px; padding: 26px 24px 18px; } .sheet h2 { font-size: 21px; line-height: 1.4; }
+.dim { position: fixed; top: 0; right: 0; bottom: 0; left: 0; background: rgba(16,27,45,.62); display: flex; align-items: flex-end; justify-content: center; padding: 14px; z-index: 9; } .sheet { width: 100%; max-width: 452px; max-height: 92vh; overflow: auto; background: #fff; border-radius: 30px; padding: 26px 24px 18px; } .sheet h2 { font-size: 21px; line-height: 1.4; }
 .gr { color: #1C6B3F; } .bl { color: #0E4696; } .rd { color: #B3261E; }
 .sk { background: #E6ECF4; border-radius: 14px; animation: p 1.1s ease-in-out infinite alternate; } @keyframes p { to { opacity: .45; } } @media (prefers-reduced-motion: reduce) { .sk { animation: none; } }
 .kk { background: #FFC93C; color: #2B2000; padding: 12px 16px; display: flex; gap: 12px; align-items: center; justify-content: space-between; font-size: 15px; font-weight: 500; } .kk button { background: #2B2000; color: #fff; border-radius: 14px; min-height: 44px; padding: 6px 14px; font-weight: 700; flex: none; }
@@ -61,18 +61,69 @@ nav { display: flex; gap: 4px; padding: 14px 16px 6px; overflow-x: auto; scrollb
 .lastb { width: 100%; min-height: 76px; border-radius: 22px; background: #0E4696; color: #fff; padding: 12px 20px; text-align: left; display: block; } .lastb b { display: block; font-size: 22px; line-height: 1.3; } .lastb em { display: block; font-style: normal; font-size: 16px; font-weight: 700; color: #FFD666; margin-bottom: 2px; } .lastb.lt2 em { color: #0E4696; } .lastb span { display: block; margin-top: 3px; font-size: 16px; color: #D5E3F7; } .lastb.lt2 { background: #E4EDF9; color: #0E4696; min-height: 64px; margin-bottom: 10px; } .lastb.lt2 b { font-size: 19px; } .lastb.lt2 span { color: #3C4960; }
 .big.s { min-height: 150px; flex-direction: row; gap: 14px; border-radius: 28px; background: #fff; color: #0E4696; box-shadow: inset 0 0 0 2px #0E4696; padding: 14px 18px; } .big.s img { width: 84px; height: 84px; border-radius: 22px; background: #0E4696; flex: none; } .big.s b { font-size: 26px; } .big.s span { color: #3C4960; } .big.s > i { font-style: normal; text-align: left; }
 .put.pc { width: auto; flex: none; padding: 6px 16px; } .zoomb { flex: none; min-height: 48px; padding: 0 14px; border-radius: 24px; background: #fff; color: #0E4696; font-size: 16px; font-weight: 700; white-space: nowrap; }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .two .b2 { min-height: 56px; border-radius: 16px; font-size: 16px; line-height: 1.3; padding: 6px 8px; } .tel { display: block; margin: 4px 0 16px; font-size: 26px; font-weight: 900; color: #0E4696; text-decoration: none; user-select: text; -webkit-user-select: text; } @media (max-height: 760px) { .hs { padding-top: 22px; padding-bottom: 26px; } .hs img { width: 132px; height: 132px; margin-bottom: 14px; } }   /* (팀장 QR · 12-26) 전화 · 연락처 저장 */
 html.zb #app { zoom: 1.15; min-height: calc(100dvh / 1.15); } html.zb .dim .sheet { zoom: 1.12; } @media (max-width: 350px) { html.zb .g2 { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
-<div id="app"><div class="fill pad"><div class="sk" style="height:76px;width:80%"></div><div class="sk" style="flex:1 0 auto;min-height:300px;border-radius:36px"></div><div class="sk" style="height:78px;border-radius:22px"></div></div></div>
+<div id="app"><div class="fill pad" id="sk0"><div class="sk" style="height:76px;width:80%"></div><div class="sk" style="flex:1 0 auto;min-height:300px;border-radius:36px"></div><div class="sk" style="height:78px;border-radius:22px"></div></div></div>
+<noscript><style>#sk0 { display: none !important; }</style><p style="margin:0 auto;max-width:480px;padding:52px 24px;font-size:20px;line-height:1.6">이 폰에서는 주문 화면을 열 수 없어요.<br>명함이나 명세서에 적힌 번호로 전화해 주세요.</p></noscript>
+<script>
+/* 안전장치(12-26) — 아래 큰 글이 멈추거나 몇 초 안에 화면이 안 그려지면 지점 이름과 [전화하기]를 보여 줘요.
+   옛 폰에서도 돌게 옛 문법(ES5)으로만 써요. 이름과 번호는 open 답이 준 것만. 폰에는 QR 글자 대신 되돌릴 수 없는 짧은 표로 적어요.
+   화면이 한 번이라도 그려졌으면(#sk0 이 없으면) 아무것도 안 해요 */
+(function () {
+  var W = window, D = document, BX = "korice-shop.v1", QX = "korice-shop.qr.v1", asked = false, last = "";
+  var local = /^(127\.0\.0\.1|localhost)$/.test(location.hostname), mem = read("localStorage", BX), ses = mem.k ? {} : read("sessionStorage", BX + ".q");
+  var q = arg("q"), s = arg("s") || (q ? "" : ses.s) || mem.s || ""; q = q || ses.q || "";
+  function read(box, k) { try { var o = JSON.parse(W[box].getItem(k) || "null"); return o && typeof o === "object" ? o : {}; } catch (e) { return {}; } }
+  function arg(k) { var x = new RegExp("[#&?]" + k + "=([^&#]*)"), m = x.exec(location.hash) || x.exec(location.search); try { return m ? decodeURIComponent(m[1].replace(/\+/g, " ")) : ""; } catch (e) { return ""; } }
+  function num(n) { return String(n || "").replace(/[^\d+]/g, ""); }
+  function esc(x) { return String(x || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function id(a, b) { var t = a + "|" + b, x = 5381, y = 52711, i, c; for (i = 0; i < t.length; i++) { c = t.charCodeAt(i); x = ((x * 33) ^ c) >>> 0; y = ((y * 31) ^ c) >>> 0; } return x.toString(36) + "-" + y.toString(36); }
+  function get(a, b) { var c = b ? read("localStorage", QX)[id(a, b)] : null; return c && typeof c === "object" ? { n: String(c.n || ""), t: num(c.t) } : null; }
+  function mine() { return get(s, q) || (!q && mem.k && num(mem.tel) ? { n: "", t: num(mem.tel) } : null); }   /* 아이콘으로 연 폰은 앱이 적어 둔 우리 지점 번호로 */
+  function put(a, b, r) {   /* open 답을 적어 둬요. 멈춘 QR 이면 지워요. 다섯 장까지만 */
+    if (!b || !r || !(r.ok || r.code === "noqr")) return; var o = read("localStorage", QX), k = id(a, b), l, i;
+    if (r.ok) o[k] = { n: String(r.site || "").slice(0, 40), t: num(r.tel).slice(0, 20), at: new Date().getTime() }; else delete o[k];
+    l = Object.keys(o).sort(function (x, y) { return ((o[y] || {}).at || 0) - ((o[x] || {}).at || 0); }); for (i = 5; i < l.length; i++) delete o[l[i]];
+    try { localStorage.setItem(QX, JSON.stringify(o)); } catch (e) { /* 비밀 창 */ }
+  }
+  function paint(c, why) {
+    var a = D.getElementById("app"), n = c ? c.n : "", t = c ? c.t : "", h, b; if (!a || !(D.getElementById("sk0") || D.getElementById("safe0"))) return;   /* 큰 글이 그린 화면은 절대 안 건드려요 */
+    h = '<main id="safe0" class="fill"><section class="hero"><img src="logo.png" alt="" onerror="this.style.display=\'none\'"><h1>' + esc(n ? (/코라이스|🧪/.test(n) ? n : "코라이스 " + n) : "코라이스") + "</h1><p>" + esc(why || (W.Shop ? "연결이 늦어지고 있어요." : "이 폰에서는 주문 화면이 잘 안 열려요.") + (t ? " 전화로 바로 주문하실 수 있어요." : "")) + '</p></section><section class="below" style="display:block">' +
+      (t ? '<a class="a b1" href="tel:' + esc(t) + '">전화하기</a>' : '<p style="text-align:center;font-size:18px;margin:6px 0">' + (n ? "담당 팀장님께 전화해 주세요." : "명함이나 명세서에 적힌<br>번호로 전화해 주세요.") + "</p>") + '<button type="button" id="safeRe" class="b2" style="margin-top:10px">다시 해 보기</button></section></main>';
+    if (h === last && D.getElementById("safe0")) return; last = h; a.innerHTML = h; b = D.getElementById("safeRe"); if (b) b.onclick = again;
+  }
+  function again() { try { if (q && !arg("q") && read("sessionStorage", BX + ".q").q !== q) location.hash = "s=" + encodeURIComponent(s) + "&q=" + encodeURIComponent(q); } catch (e) { /* 그대로 */ } location.reload(); }
+  function trust(f) {   /* 큰 글의 pinOk 와 같은 규칙: 우리 서버로 가는 QR 일 때만 물어봐요 */
+    if (local) { f(); return; } if (!/^[a-z0-9]{15,30}$/.test(s)) return;
+    var p = ((D.querySelector("meta[name=korice-shop-pin]") || {}).content || "").replace(/\s/g, ""), c = W.crypto && (W.crypto.subtle || W.crypto.webkitSubtle), u, i; if (!p || s === mem.s) { f(); return; } if (!c) return;
+    u = new Uint8Array(s.length); for (i = 0; i < s.length; i++) u[i] = s.charCodeAt(i);
+    c.digest({ name: "SHA-256" }, u).then(function (d) { var v = new Uint8Array(d), h = "", j; for (j = 0; j < v.length; j++) h += (v[j] < 16 ? "0" : "") + v[j].toString(16); if (h === p) f(); });
+  }
+  function ask() {   /* 큰 글이 부르는 그 자리에 그 말(open) 그대로 */
+    if (asked || !q) return; asked = true;
+    trust(function () {
+      var u = local ? "https://fake.test/functions/v1/shop-app" : "https://" + s + ".supabase.co/functions/v1/shop-app", b = JSON.stringify({ act: "open", q: q }), x;
+      function got(t) { var r = null; try { r = JSON.parse(t); } catch (e) { /* 답이 아님 */ } if (!r || typeof r !== "object") return; put(s, q, r); if (r.ok) paint({ n: String(r.site || ""), t: num(r.tel) }); else if (r.code === "noqr") paint(null, String(r.why || "")); }
+      if (W.fetch) W.fetch(u, { method: "POST", credentials: "omit", referrerPolicy: "no-referrer", headers: { "Content-Type": "application/json" }, body: b }).then(function (z) { return z.text(); }).then(got, function () { /* 6초 뒤 화면으로 */ });
+      else { x = new XMLHttpRequest(); x.open("POST", u); x.setRequestHeader("Content-Type", "application/json"); x.onload = function () { got(x.responseText); }; x.send(b); }
+    });
+  }
+  function dead() { if (W.Shop || !D.getElementById("sk0")) return; var c = mine(); if (c || !q) paint(c); ask(); }   /* 큰 글이 아예 못 돈 폰 — 기다리지 않고 바로 */
+  W.Safe0 = { get: get, put: put };
+  if (D.readyState === "loading") D.addEventListener("DOMContentLoaded", dead); else dead();
+  setTimeout(function () { if (!D.getElementById("sk0")) return; var c = mine(); paint(c); if (!c) ask(); }, 6000);
+})();
+</script>
 <script>
 "use strict";
-// 코라이스 식당앱 (2차 · 2026-12-24)   ※ 서버가 1차(53번)뿐이거나 기능이 꺼져 있으면 새 단추는 하나도 안 보여요
+// 코라이스 식당앱 (2차 · 2026-12-24 · 팀장 QR 12-26)   ※ 서버가 1차(53번)뿐이거나 기능이 꺼져 있으면 새 단추는 하나도 안 보여요
 //  · 물건 · 값 · 전화번호 · 서버 주소는 이 파일에 없어요. 모두 지휘자(서버의 문)가 줘요. 서버 자리는 QR 링크에 실려 와요
-//  · 이 폰에 남기는 것은 'korice-shop.v1' 한 칸뿐(연결 열쇠 · 아직 못 보낸 주문). 업무폰 앱 칸(korice-phone.…)은 읽지도 쓰지도 않아요
+//  · 이 폰에 남기는 것은 'korice-shop.v1'(연결 열쇠 · 아직 못 보낸 주문)과 'korice-shop.qr.v1'(찍은 QR 마다 지점 이름 · 번호, 위 안전장치) 두 칸뿐. 업무폰 앱 칸(korice-phone.…)은 읽지도 쓰지도 않아요
 //  · 서버가 준 글은 모두 esc() 를 거쳐 글로만 그려요
-const BOX = "korice-shop.v1", VER = "5";
+const BOX = "korice-shop.v1", VER = "6";
 const $ = function (id) { return document.getElementById(id); };
 const esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
 const won = function (n) { return Math.round(Number(n) || 0).toLocaleString("ko-KR") + "원"; };
@@ -98,6 +149,11 @@ const PHONE = '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24
 const callBtn = function (n, text, cls) { return tel(n) ? '<a class="a ' + (cls || "b1") + '" href="tel:' + esc(tel(n)) + '">' + PHONE + esc(text) + "</a>" : ""; };
 const BACK = '<button type="button" class="back" data-a="back" aria-label="앞 화면으로"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>';
 const top_ = function (t, r) { return '<header class="top">' + BACK + "<h1>" + esc(t) + "</h1>" + (r ? "<p>" + esc(r) + "</p>" : "") + "</header>"; };
+// ─── 팀장 QR ───
+const seen = function (q, r) { const s = window.Safe0; if (!s || !q) return {}; if (r) s.put(mem.s, q, r); return s.get(mem.s, q) || {}; };   // 찍은 QR 의 지점 이름 · 번호를 적어 두고 꺼내기
+const own = function (d, c) { const n = d && typeof d.ours === "string" ? d.ours.trim().slice(0, 40) : ""; return n ? '<p class="s19 own"' + (c ? ' style="' + c + '"' : "") + ">사장님은 <b>" + esc(n + (/지점|본점|코라이스/.test(n) ? "" : "지점")) + "</b>에서 모시고 있어요</p>" : ""; };   // 다른 까닭은 말하지 않아요
+const bossName = function (x) { const n = String(x || "").replace(/🧪/g, "").trim(); return ((/코라이스/.test(n) ? "" : "코라이스 ") + n + (/팀장$/.test(n) ? "" : " 팀장")).replace(/\s+/g, " "); };
+const vcard = function (n, t) { const e = n.replace(/[\\;,]/g, "\\$&"); return ["BEGIN:VCARD", "VERSION:3.0", "N:" + e + ";;;;", "FN:" + e, "TEL;TYPE=" + (/^(\+82|0)1/.test(t) ? "CELL" : "WORK") + ":" + t, "END:VCARD", ""].join("\r\n"); };
 const siteName = function (x) { return x ? (/코라이스|🧪/.test(x) ? x : "코라이스 " + x) : ""; };
 
 // ─── 담은 것 ───
@@ -171,18 +227,18 @@ const MSG = function () { return st.msg ? '<p class="card" role="status" style="
 const PAIR = function (d, sm) { return d.pair && sm ? '<section class="card row" style="background:#E4EDF9;padding:10px 18px"><span style="font-size:16px;color:#3C4960">확인 숫자 (여쭤 보면<br>이 숫자를 말씀해 주세요)</span><b style="font-size:34px;color:#0E4696">' + esc(d.pair) + "</b></section>" : d.pair ? '<section class="card ask" style="margin-top:14px"><p style="font-size:17px">' + (d.share ? "사장님 폰에 같은 숫자가 보이면<br><b>[우리 가게 폰이에요]</b>를 눌러 달라고 하세요" : "팀장님이 전화로 물어보시면<br>이 숫자를 말씀해 주세요") + '</p><p style="font-size:44px;font-weight:900;color:#0E4696;line-height:1.3">' + esc(d.pair) + "</p>" + (d.share ? '<p style="font-size:15px;color:#3C4960">팀장님이 전화로 물어보셔도 이 숫자예요</p>' : "") + "</section>" : ""; };
 const V = {
   load: function () { return $("app").innerHTML; },
-  msg: function () { const d = st.d || {}; return '<main class="fill pad2"><h1 class="t30">' + esc(d.title || "잠깐만요") + '</h1><p class="s19">' + esc(d.why || "") + "</p>" + (d.call && !tel(d.tel || mem.tel) ? '<p class="s19">담당 팀장님께 전화해 주세요.</p>' : "") + '<div style="margin-top:auto;display:flex;flex-direction:column;gap:8px">' + (d.call ? callBtn(d.tel || mem.tel, "전화하기") : callBtn(d.tel, "전화로 주문하기")) + (d.again ? '<button type="button" class="b2" data-a="again">다시 해 보기</button>' : "") + "</div></main>"; },
+  msg: function () { const d = st.d || {}; return '<main class="fill pad2"><h1 class="t30">' + esc(d.title || "잠깐만요") + '</h1><p class="s19">' + esc(d.why || "") + "</p>" + (d.site ? '<p class="s19"><b>' + esc(siteName(d.site)) + "</b></p>" : "") + (d.call && !tel(d.tel || mem.tel) ? '<p class="s19">담당 팀장님께 전화해 주세요.</p>' : "") + '<div style="margin-top:auto;display:flex;flex-direction:column;gap:8px">' + (d.call ? callBtn(d.tel || mem.tel, "전화하기") : callBtn(d.tel, d.site ? "전화하기" : "전화로 주문하기")) + (d.again ? '<button type="button" class="b2" data-a="again">다시 해 보기</button>' : "") + "</div></main>"; },
   off: function () { const d = st.home && st.home.off ? st.home : st.d || {}; return '<main class="fill"><section class="hero"><img src="logo.png" alt=""><h1>지금은 전화로<br>주문해 주세요</h1><p>' + esc(siteName(d.site)) + '</p></section><section class="below">' + (callBtn(d.tel || mem.tel, "전화로 주문하기") || '<p class="site">담당 팀장님께 전화해 주세요</p>') + "</section></main>"; },
-  hello: function () { return '<main class="fill"><section class="hero"><img src="logo.png" alt=""><h1>쌀, 김치, 계란<br>코라이스가<br>갖다 드려요</h1><p>앱을 내려받지 않아도 바로 주문하실 수 있어요</p></section><section class="below"><button type="button" class="b1" data-a="form">처음 주문해요</button><button type="button" class="b2" data-a="old">이미 거래하고 있어요</button>' + (st.other ? '<button type="button" class="b3" data-a="known">' + esc(st.d.name) + "이(가) 맞아요</button>" : "") + '<p class="msg">' + esc(st.msg) + '</p><p class="site">' + esc(siteName(st.d.site)) + "</p></section></main>"; },
+  hello: function () { const two = st.d.kind === "site" && tel(st.d.tel); return '<main class="fill"><section class="hero' + (two ? " hs" : "") + '"><img src="logo.png" alt=""><h1>쌀, 김치, 계란<br>코라이스가<br>갖다 드려요</h1><p>앱을 내려받지 않아도 바로 주문하실 수 있어요</p></section><section class="below"><button type="button" class="b1" data-a="form">처음 주문해요</button><button type="button" class="b2" data-a="old">이미 거래하고 있어요</button>' + (st.other ? '<button type="button" class="b3" data-a="known">' + esc(st.d.name) + "이(가) 맞아요</button>" : "") + '<p class="msg">' + esc(st.msg) + "</p>" + (two ? '<div class="two">' + callBtn(st.d.tel, "전화하기", "b2") + '<button type="button" class="b2" data-a="contact">팀장 연락처 저장</button></div>' : "") + '<p class="site">' + esc(siteName(st.d.site)) + "</p></section></main>"; },
   known: function () { return '<main class="fill"><section class="hero"><img src="logo.png" alt=""><h1 style="font-size:36px">' + esc(st.d.name) + '<br>사장님이세요?</h1><p>처음 한 번만 문자로 확인하면, 다음부터는 바로 주문하실 수 있어요</p></section><section class="below"><button type="button" class="b1" data-a="yes">네, 문자로 확인할게요</button><button type="button" class="b2" data-a="other">아니요, 다른 가게예요</button><p class="msg">' + esc(st.msg) + '</p><p class="site">' + esc(siteName(st.d.site)) + "</p></section></main>"; },
   form: function () { const f = st.form; return '<main class="fill" style="padding:14px 20px calc(20px + env(safe-area-inset-bottom))"><button type="button" class="back" style="margin-left:-12px" data-a="back" aria-label="앞 화면으로">' + BACK.slice(BACK.indexOf("<svg"), BACK.indexOf("</button>")) + '</button><h1 class="t" style="margin:6px 0 20px">어디로, 무엇을<br>갖다 드릴까요?</h1><div style="display:flex;flex-direction:column;gap:14px">' +
     '<label class="fld">가게 이름<input id="fName" maxlength="30" autocomplete="organization" placeholder="예: ○○식당" value="' + esc(f.name) + '"></label><label class="fld">가게 주소<input id="fAddr" maxlength="80" autocomplete="street-address" placeholder="예: 인천 ○○구 ○○로 12" value="' + esc(f.addr) + '"></label><label class="fld">필요한 물건을 편하게 적어 주세요<textarea id="fSay" rows="4" maxlength="500" placeholder="예: 쌀 20키로 2포대">' + esc(f.say) + '</textarea></label><p class="nopw" style="margin:8px 2px 0;font-size:15px;color:#55627A">문 비밀번호는 적지 말고 전화로 알려 주세요.</p></div><p class="msg" id="fMsg">' + esc(st.msg) + '</p><p style="margin:14px 2px 16px;font-size:15px;color:#55627A">가격은 확인 전화 때 알려 드려요. 적어 주신 내용은 주문과 배송에만 써요.</p><div style="margin-top:auto;display:flex;flex-direction:column;gap:8px">' + (st.full ? callBtn(st.d.tel || mem.tel, "전화로 주문하기") : "") + '<button type="button" class="' + (st.full && tel(st.d.tel || mem.tel) ? "b2" : "b1") + '" data-a="apply">첫 주문 보내기</button></div></main>'; },
   got: function () { const d = st.d, can = !!d.smsTo; return '<main class="fill pad2"><h1 class="t30">' + (d.new ? "주문을 받았어요" : can ? "문자로 한 번<br>확인할게요" : "전화로 한 번<br>확인할게요") + '</h1><p class="s19">' + (d.new ? "코라이스에서 확인하고<br>" + esc(d.dayText || "다음 배송일에") + " 배송해 드릴게요." : esc(d.name ? d.name + " 사장님 폰을 연결해요." : "거래하시는 가게를 찾아 연결해요.")) + '</p><section class="card" style="margin:32px 0 20px;border-radius:26px;padding:24px 22px"><h2 style="font-size:21px;line-height:1.4">' + (d.new ? "첫 주문만 " + (can ? "문자" : "전화") + "로<br>한 번 확인할게요" : "처음 한 번만 하면 돼요") + '</h2><p style="margin:6px 0 18px;color:#3C4960">' + (d.new ? "주문은 이미 들어왔어요. " : "") + (can ? "문자 창에서 <b>보내기</b>만 눌러 주세요." : "팀장님이 확인하면 이 화면이 저절로 바뀌어요. 전화 받으실 번호를 적어 주시면 더 빨라요.") + "</p>" + (can ? '<div style="background:#E4EDF9;border-radius:20px 20px 4px 20px;padding:14px 16px;line-height:1.6;margin-left:28px">[코라이스 ' + esc(d.code) + "]<br>번호 확인</div>" : "") + '</section>' + PAIR(d, can && !d.share) + '<div style="margin-top:auto;display:flex;flex-direction:column;gap:6px">' + (can ? '<a class="b1 a" data-a="sms" href="sms:' + esc(tel(d.smsTo)) + "?body=" + encodeURIComponent(d.smsText) + '">문자 창 열기</a>' : "") + (can ? '<button type="button" class="b3" data-a="nosms">문자를 보낼 수 없어요</button>' : '<button type="button" class="b1" data-a="nosms">전화 받을 번호 적기</button>' + callBtn(d.tel, "팀장님께 전화하기", "b2")) + "</div></main>"; },
   num: function () { return '<main class="fill pad2"><h1 class="t30">번호를 적어 주시면<br>전화로 확인할게요</h1><label class="fld" style="margin-top:28px">사장님 휴대폰 번호<input id="nTel" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="010-0000-0000"></label><p class="msg" id="fMsg">' + esc(st.msg) + '</p><div style="margin-top:auto;display:flex;flex-direction:column;gap:6px"><button type="button" class="b1" data-a="num">이 번호로 전화 받을게요</button><button type="button" class="b3" data-a="back">앞 화면으로</button></div></main>'; },
-  wait: function () { const d = st.d, li = function (a, b, c) { return '<li class="row"><span>' + a + '</span><b class="' + (c || "gr") + '">' + b + "</b></li>"; }; return '<main class="fill pad2"><h1 class="t30">확인하고 있어요</h1><ol class="card" style="list-style:none;margin-top:26px;padding:20px 22px;border-radius:26px;display:flex;flex-direction:column;gap:16px;font-size:18px">' + (d.new ? li("주문 받음", "끝났어요") : "") + li("문자 확인", d.numok ? "끝났어요" : d.ask === "sms" ? "기다리는 중" : "전화로 할게요", d.numok ? "gr" : "bl") + li("<b>팀장님 확인</b>", "기다리는 중", "bl") + '</ol>' + PAIR(d) + '<p class="s19" style="font-size:16px">확인되면 이 화면이 저절로 바뀌어요. 닫았다가 나중에 다시 여셔도 돼요.</p>' + V.icon() + '<div style="margin-top:16px;display:flex;flex-direction:column;gap:6px">' + (!d.numok && d.smsTo ? '<button type="button" class="b2" data-a="toGot">문자 다시 보내기</button>' : "") + callBtn(d.tel, "팀장님께 전화하기", "b2") + "</div></main>"; },
+  wait: function () { const d = st.d, li = function (a, b, c) { return '<li class="row"><span>' + a + '</span><b class="' + (c || "gr") + '">' + b + "</b></li>"; }; return '<main class="fill pad2"><h1 class="t30">확인하고 있어요</h1>' + own(d) + '<ol class="card" style="list-style:none;margin-top:26px;padding:20px 22px;border-radius:26px;display:flex;flex-direction:column;gap:16px;font-size:18px">' + (d.new ? li("주문 받음", "끝났어요") : "") + li("문자 확인", d.numok ? "끝났어요" : d.ask === "sms" ? "기다리는 중" : "전화로 할게요", d.numok ? "gr" : "bl") + li("<b>팀장님 확인</b>", "기다리는 중", "bl") + '</ol>' + PAIR(d) + '<p class="s19" style="font-size:16px">확인되면 이 화면이 저절로 바뀌어요. 닫았다가 나중에 다시 여셔도 돼요.</p>' + V.icon() + '<div style="margin-top:16px;display:flex;flex-direction:column;gap:6px">' + (!d.numok && d.smsTo ? '<button type="button" class="b2" data-a="toGot">문자 다시 보내기</button>' : "") + callBtn(d.tel, "팀장님께 전화하기", "b2") + "</div></main>"; },
   icon: function () { if (isApp() || ((inKakao || inOther) && (!canMove() || st.scr === "wait"))) return '<div style="flex:1 0 auto"></div>'; return '<section style="margin-top:14px;flex:1 0 auto;background:#0E4696;color:#fff;border-radius:32px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 20px"><img src="icon.png" alt="코라이스 아이콘" style="width:108px;height:108px;border-radius:26px;box-shadow:0 0 0 4px #fff"><h2 style="margin-top:24px;font-size:24px;line-height:1.4">다음엔 QR 없이<br>이 아이콘만 누르세요</h2></section><button type="button" class="b1" style="margin-top:16px" data-a="icon">바탕화면에 아이콘 두기</button>'; },
-  linked: function () { return '<main class="fill pad2"><h1 class="t30">' + esc(st.home.name) + ' 사장님,<br>연결됐어요</h1><p class="s19">이제 문자 없이 바로 주문하실 수 있어요.</p>' + V.icon() + '<button type="button" class="' + (isApp() ? "b1" : "b2") + '" style="margin-top:8px" data-a="gate">' + (isApp() ? "바로 주문할게요" : "나중에 하고 바로 주문할게요") + "</button></main>"; },
-  ok: function () { const h = st.home, o = (h.recent || [])[0], s = o && (STATE[o.state] || [""]); return '<main class="fill" style="background:#0E4696;color:#fff;padding:56px 24px calc(28px + env(safe-area-inset-bottom))"><img src="logo.png" alt="" style="width:150px;height:150px;margin-left:-8px;display:block"><h1 style="margin-top:22px;font-size:35px;font-weight:900;line-height:1.28;letter-spacing:-.03em">' + esc(h.name) + josa(h.name) + '<br>코라이스<br>정식 인증 거래처가<br>되었어요</h1><p style="margin:14px 0 24px;font-size:18px;color:#D5E3F7">사장님, 반갑습니다. 잘 모실게요.</p>' + (o ? '<section class="card" style="margin-top:auto;color:#101B2D;border-radius:26px;padding:20px 22px"><div class="row"><h2 style="font-size:17px">첫 주문 ' + esc(s[0]) + '</h2><b class="gr r">' + esc(o.dayText) + '</b></div><p style="margin-top:10px;font-size:17px;color:#3C4960;white-space:pre-line">' + esc(what(o)) + "</p>" + (o.total > 0 ? '<p style="margin-top:4px;font-size:28px;font-weight:900">' + won(o.total) + "</p>" : "") + "</section>" : '<div style="margin-top:auto"></div>') + '<button type="button" class="b1" style="margin-top:14px;background:#101B2D" data-a="gate">코라이스 들어가기</button></main>'; },
+  linked: function () { return '<main class="fill pad2"><h1 class="t30">' + esc(st.home.name) + ' 사장님,<br>연결됐어요</h1>' + own(st.home) + '<p class="s19">이제 문자 없이 바로 주문하실 수 있어요.</p>' + V.icon() + '<button type="button" class="' + (isApp() ? "b1" : "b2") + '" style="margin-top:8px" data-a="gate">' + (isApp() ? "바로 주문할게요" : "나중에 하고 바로 주문할게요") + "</button></main>"; },
+  ok: function () { const h = st.home, o = (h.recent || [])[0], s = o && (STATE[o.state] || [""]); return '<main class="fill" style="background:#0E4696;color:#fff;padding:56px 24px calc(28px + env(safe-area-inset-bottom))"><img src="logo.png" alt="" style="width:150px;height:150px;margin-left:-8px;display:block"><h1 style="margin-top:22px;font-size:35px;font-weight:900;line-height:1.28;letter-spacing:-.03em">' + esc(h.name) + josa(h.name) + '<br>코라이스<br>정식 인증 거래처가<br>되었어요</h1><p style="margin:14px 0 24px;font-size:18px;color:#D5E3F7">사장님, 반갑습니다. 잘 모실게요.</p>' + own(h, "margin:-14px 0 24px;font-size:18px;color:#fff") + (o ? '<section class="card" style="margin-top:auto;color:#101B2D;border-radius:26px;padding:20px 22px"><div class="row"><h2 style="font-size:17px">첫 주문 ' + esc(s[0]) + '</h2><b class="gr r">' + esc(o.dayText) + '</b></div><p style="margin-top:10px;font-size:17px;color:#3C4960;white-space:pre-line">' + esc(what(o)) + "</p>" + (o.total > 0 ? '<p style="margin-top:4px;font-size:28px;font-weight:900">' + won(o.total) + "</p>" : "") + "</section>" : '<div style="margin-top:auto"></div>') + '<button type="button" class="b1" style="margin-top:14px;background:#101B2D" data-a="gate">코라이스 들어가기</button></main>'; },
   gate: function () {
     const h = st.home, R = h.recent || [], t = today(), vs = h.vendors || [];
     const O = R.filter(active).slice(0, 2).concat([R.find(function (x) { return x.state === "done" && kday(x.doneAt) === t; }), R.find(late)]).filter(Boolean).slice(0, 3);   // 아직 안 끝난 주문이 먼저(두 장까지), 그다음 오늘 도착한 것 · 날이 지나도록 확인이 안 된 것
@@ -230,7 +286,7 @@ const row = function (x, v) { return '<div class="ln"><div><p style="font-size:1
 const josa = function (s) { const c = String(s || "").trim().slice(-1).charCodeAt(0); return c >= 0xAC00 && c <= 0xD7A3 ? ((c - 0xAC00) % 28 ? "이" : "가") : "이"; };
 const isApp = function () { return matchMedia("(display-mode: standalone)").matches || navigator.standalone === true; };
 const canMove = function () { return mem.via !== "site"; };   // 지점 QR 로 신청한 폰은 크롬에서 열면 처음부터라 신청이 두 장이 돼요 → 신청 뒤에는 크롬 단추를 안 보여요
-const inKakao = /KAKAOTALK/i.test(navigator.userAgent), inOther = /NAVER\(|Instagram|FBAN|FBAV|Line\//i.test(navigator.userAgent);
+const inKakao = /KAKAOTALK/i.test(navigator.userAgent), inOther = /NAVER\(|Instagram|FBAN|FBAV|Line\//i.test(navigator.userAgent), inView = /; wv\)/.test(navigator.userAgent);
 function keepSay() { const e = $("clSay"); if (e && st.cl) st.cl.say = e.value; }
 function draw() {
   keepSay(); const a = $("app"), y = st.keepY ? scrollY : 0; const h = V[st.scr] ? V[st.scr]() : ""; if (st.scr !== "load") a.innerHTML = ((inKakao || inOther) && !st.kkOff && /^(hello|known|got|gate|linked|wait)$/.test(st.scr) ? (/^(hello|known)$/.test(st.scr) ? '<div class="kk"><span>먼저 크롬으로 여시면 다음부터 편해요</span><button type="button" data-a="chrome">크롬으로 열기</button></div>' : /^(got|wait)$/.test(st.scr) ? '<div class="kk"><span>확인될 때까지 이 창에서 보시면 돼요</span></div>' : canMove() ? '<div class="kk"><span>여기서는 아이콘을 둘 수 없어요</span><button type="button" data-a="chrome">크롬으로 열기</button></div>' : "") : "") + (st.home && st.home.test && /^(gate|home|done)$/.test(st.scr) ? '<div class="tst">시험 가게예요. 진짜 주문이 아니에요</div>' : "") + h; scrollTo(0, y); st.keepY = false;
@@ -245,6 +301,7 @@ async function opened() {   // 켤 때 · 돌아올 때
   const r = await ask({ act: "me", k: mem.k }); return took(r);
 }
 function took(r) {   // 폰 열쇠로 받은 답 하나를 화면에
+  if (typeof r.ours === "string" && r.ours && !tel(r.tel) && mem.tel) { mem.tel = ""; keep(); }   // 원래 지점으로 간 폰에 처음 지점 번호가 남지 않게
   if (r.state === "on") { try { sessionStorage.removeItem(BOX + ".q"); } catch (e) { /* 없음 */ }   // 연결됐으면 QR 글자는 이 창에서도 지워요
     const S0 = st.scr === "cart" && !st.v && !st.busy && st.home ? sums("") : null; st.home = r; st.at = Date.now(); mem.nm = r.name; mem.form = null; const lost = r.items ? clean("") : 0; if (lost && st.scr === "load") st.lost = lost; const was = mem.wait, nw = mem.nw; mem.wait = 0; keep();
     if (r.off) { show("off"); return true; }
@@ -256,9 +313,9 @@ function took(r) {   // 폰 열쇠로 받은 답 하나를 화면에
     return true;
   }
   if (r.state === "wait" && r.off) { mem.wait = 1; keep(); show("off", { d: r, home: null }); return true; }
-  if (r.state === "wait" || r.state === "no") { mem.wait = 1; mem.nw = r.new ? 1 : 0; keep(); st.d = Object.assign({ kind: "" }, st.d, r); if (r.state === "no") { show("msg", { d: Object.assign(st.d, { call: 1, title: "전화로 말씀 나눌게요", why: "이번 신청은 앱으로 이어 드리지 못했어요. 전화 주시면 도와드릴게요." }) }); return true; } if (st.scr === "num") return true; const to = r.ask === "sms" && !r.numok && !st.sent ? "got" : "wait"; if (st.scr !== to || !st.shown || st.shown !== JSON.stringify([r.ask, r.numok, r.code])) { st.shown = JSON.stringify([r.ask, r.numok, r.code]); show(to); } else tick(); return true; }
+  if (r.state === "wait" || r.state === "no") { mem.wait = 1; mem.nw = r.new ? 1 : 0; keep(); st.d = Object.assign({ kind: "" }, st.d, r); if (r.state === "no") { show("msg", { d: Object.assign(st.d, { call: 1, title: "전화로 말씀 나눌게요", why: "이번 신청은 앱으로 이어 드리지 못했어요. 전화 주시면 도와드릴게요." }) }); return true; } if (st.scr === "num") return true; const to = r.ask === "sms" && !r.numok && !st.sent ? "got" : "wait"; if (st.scr !== to || !st.shown || st.shown !== JSON.stringify([r.ask, r.numok, r.code, r.ours, r.tel])) { st.shown = JSON.stringify([r.ask, r.numok, r.code, r.ours, r.tel]); show(to); } else tick(); return true; }
   if (r.code === "cut" || r.code === "nokey") { mem.k = ""; mem.wait = 0; newShop(); keep(); if (st.q && st.scr === "load") return false; show("msg", { d: { title: "가게 QR을 찍어 주세요", why: r.why, call: 1, tel: r.tel, again: st.q ? 1 : 0 } }); return true; }
-  if (st.scr === "load" || st.scr === "msg") show("msg", { d: { title: "연결이 잘 안 돼요", why: r.why, tel: (st.home || {}).tel, again: 1 } });
+  if (st.scr === "load" || st.scr === "msg") { const c = st.home ? {} : seen(st.q); show("msg", { d: { title: "연결이 잘 안 돼요", why: r.why, tel: (st.home || {}).tel || c.t, site: c.n, again: 1 } }); }
   return true;
 }
 function tick() {   // 확인을 기다리는 동안만 3초마다 물어봐요. 화면이 꺼져 있으면 쉬어요
@@ -307,11 +364,20 @@ async function icon() {
   const sam = /SamsungBrowser/i.test(navigator.userAgent); sheet("<h2>바탕화면에 아이콘 두기</h2><p style=\"margin:10px 0 18px;color:#3C4960;font-size:17px\">" + (sam ? "아래쪽 메뉴(줄 세 개) → <b>현재 페이지 추가</b> → <b>홈 화면</b>을" : "오른쪽 위 점 세 개 → <b>홈 화면에 추가</b>를") + ' 눌러 주세요.</p><button type="button" class="b1" data-a="close">알겠어요</button>');
 }
 function toChrome() { const u = location.origin + location.pathname + "?s=" + encodeURIComponent(mem.s) + (st.q ? "&q=" + encodeURIComponent(st.q) : ""); location.href = inKakao ? "kakaotalk://web/openExternal?url=" + encodeURIComponent(u) : "intent://" + u.replace(/^https?:\/\//, "") + "#Intent;scheme=https;package=com.android.chrome;end"; }
+async function copyTel(b) {   // 번호 복사 — 새 길이 막힌 폰은 옛 길로
+  const t = b.dataset.i; let ok = false; try { await navigator.clipboard.writeText(t); ok = true; } catch (e) { const x = document.createElement("textarea"); x.value = t; x.readOnly = true; x.style.cssText = "position:fixed;top:0;left:0;opacity:0;font-size:16px"; (b.parentNode || document.body).appendChild(x); x.select(); x.setSelectionRange(0, 30); try { ok = document.execCommand("copy"); } catch (y) { /* 아래 글로 */ } x.remove(); }
+  b.textContent = ok ? "복사했어요" : "위의 번호를 꾹 눌러 복사해 주세요";
+}
+function contact() {   // 팀장 연락처 저장 — 파일을 만들어 폰에 넘겨요. 파일 받기가 막힌 창(카카오톡 등)에서는 복사 · 전화로
+  const d = st.d || {}, n = bossName(d.site), t = tel(d.tel); if (!t) return; let ok = !(inKakao || inOther || inView);
+  if (ok) try { const u = URL.createObjectURL(new Blob([vcard(n, t)], { type: "text/vcard;charset=utf-8" })), a = document.createElement("a"); a.href = u; a.download = n.replace(/[\\/:*?"<>|\s]+/g, "-") + ".vcf"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 60000); } catch (e) { ok = false; }
+  sheet("<h2>" + (ok ? "받은 연락처 파일을<br>열어 주세요" : "이 창에서는 바로<br>저장할 수 없어요") + '</h2><p style="margin:10px 0 14px;color:#3C4960;font-size:17px">' + (ok ? "화면에 나온 <b>열기</b>나 받은 파일을 누르면 연락처에 저장돼요. 안 되면 번호를 복사해 주세요." : "번호를 복사해서 연락처에 넣으시거나, 번호를 눌러 바로 전화하세요.") + '</p><p style="font-size:17px;font-weight:700">' + esc(n) + '</p><a class="tel" href="tel:' + esc(t) + '">' + esc(d.tel) + '</a><button type="button" class="' + (ok ? "b2 ln2" : "b1") + '" data-a="copyTel" data-i="' + esc(t) + '">번호 복사하기</button><button type="button" class="b3" style="margin-top:6px" data-a="close">닫기</button>');
+}
 const DO = {
   back: function () { if (history.state && history.state.s) history.back(); else goBack(); }, again: start, form: function () { show("form"); }, old: function () { join(true); }, yes: function () { join(false); }, other: function () { st.other = true; show("hello"); }, known: function () { st.other = false; show("known"); }, sure: function () { closeSheet(); order(null, true); }, apply: apply,
   sms: function () { st.sent = true; setTimeout(function () { if (st.scr === "got") show("wait"); }, 1200); return true; }, nosms: function () { show("num"); }, toGot: function () { st.sent = false; show("got"); },
   num: async function () { const n = $("nTel").value; if (st.busy) return; st.busy = true; const r = await ask({ act: "typed", k: mem.k, tel: n }); st.busy = false; if (!r.ok) { st.msg = r.why; $("fMsg").textContent = r.why; return; } st.sent = true; st.scr = "load0"; took(r); },
-  gate: function () { endEdit(); show("gate"); if (Date.now() - st.at > 30000) opened(); }, home: function () { show("home", { v: "" }); if (st.lost) { st.msg = "담아 두신 물건 " + st.lost + "가지는 지금 없어요."; st.lost = 0; draw(); } if (Date.now() - st.at > 60000) opened(); }, cat: function (b) { const same = st.scr === "cat"; st.cat = b.dataset.c; if (same) draw(); else show("cat"); }, icon: icon, chrome: toChrome, close: closeSheet,
+  gate: function () { endEdit(); show("gate"); if (Date.now() - st.at > 30000) opened(); }, home: function () { show("home", { v: "" }); if (st.lost) { st.msg = "담아 두신 물건 " + st.lost + "가지는 지금 없어요."; st.lost = 0; draw(); } if (Date.now() - st.at > 60000) opened(); }, cat: function (b) { const same = st.scr === "cat"; st.cat = b.dataset.c; if (same) draw(); else show("cat"); }, icon: icon, contact: contact, copyTel: copyTel, chrome: toChrome, close: closeSheet,
   putN: function (b) { const x = find(b.dataset.i, ven()); setQty(b.dataset.i, x ? Math.max(1, lastN(x)) : 1, ven()); st.keepY = true; redraw(b); },
   again1: function () { const l = lastL(); if (!l.length) { DO.home(); return; } endEdit(); const gone = ((st.home || {}).last || []).length - l.length, mix = lines("").filter(function (x) { return !l.some(function (y) { return String(y.i) === String(x.i); }); });
     l.forEach(function (x) { cart("")[x.i] = x.q; }); draft(); show("home", { v: "" }); show("cart", { v: "" }); const m = (gone > 0 ? "지난번 물건 가운데 " + gone + "가지는 지금 없어서 뺐어요. " : "") + (mix.length ? "담아 두신 " + mix[0].n + (mix.length > 1 ? " 외 " + (mix.length - 1) + "가지" : "") + "도 같이 있어요. 필요 없으면 빼 주세요." : ""); if (m) { st.msg = m.trim(); draw(); } },   // 첫 화면에서 두 번(지난번처럼 → 이대로 주문하기)
@@ -366,10 +432,10 @@ async function start() {
   if (s && s !== mem.s && (local || /^[a-z0-9]{15,30}$/.test(s))) { if (!(await pinOk(s))) { show("msg", { d: { title: "이 QR은 열 수 없어요", why: "코라이스에서 드린 QR이 맞는지 봐 주세요." } }); return; } if (mem.s) { mem = { s: s, k: "", wait: 0, nw: 0, pend: null, nm: "", tel: "", via: "", cart: null, form: null }; st.carts = {}; st.note = ""; } mem.s = s; keep(); }   // 다른 서버 QR 이면 앞 열쇠는 절대 안 보내요
   st.q = q; if (q) { try { sessionStorage.setItem(BOX + ".q", JSON.stringify({ s: s, q: q })); } catch (e) { /* 이번만 */ } if (h.get("q") || g.get("q")) history.replaceState(null, "", location.pathname); }
   if (q) {
-    const r = await ask({ act: "open", q: q, k: mem.k || undefined });
+    const r = await ask({ act: "open", q: q, k: mem.k || undefined }), c = seen(q, r);
     if (mem.k && (r.mine || r.code === "noqr" || r.code === "net" || r.code === "down" || r.code === "slow")) { if (await opened()) return; }   // 이미 이 가게로 연결된 폰이면 바로 안으로
     if (r.off) { show("off", { d: r }); return; }
-    if (!r.ok) { show("msg", { d: { title: r.code === "noqr" ? "새 QR이 필요해요" : "연결이 잘 안 돼요", why: r.why, again: r.code !== "noqr" } }); return; }
+    if (!r.ok) { show("msg", { d: { title: r.code === "noqr" ? "새 QR이 필요해요" : "연결이 잘 안 돼요", why: r.why, tel: c.t, site: c.n, again: r.code !== "noqr" } }); return; }
     show(r.kind === "shop" ? "known" : "hello", { d: r, other: false }); return;
   }
   if (mem.k) { await opened(); return; }
